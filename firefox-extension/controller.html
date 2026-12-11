@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Ask All</title>
+  <link rel="stylesheet" href="controller.css" />
+</head>
+<body>
+  <div id="main">
+    <select id="history" title="Pick a past question to edit or resend (or press Up in an empty box)"></select>
+    <textarea id="question" placeholder="Ask every site… (Enter to send, Shift+Enter for a new line, Up for past questions)"></textarea>
+  </div>
+  <div id="side">
+    <button id="send">Send to all</button>
+    <div class="row">
+      <button id="arrange" title="Open any missing provider windows and lay them out side by side">Arrange</button>
+      <button id="new-chats" title="Start a new chat in every provider window">New chats</button>
+    </div>
+    <div class="row">
+      <button id="settings" title="Choose which chat sites to use">Settings</button>
+      <button id="close-all" title="Close Ask All and every chat window it opened">Close all</button>
+    </div>
+    <div id="active"></div>
+    <div id="status"></div>
+  </div>
+  <script src="providers.js"></script>
+  <script src="history.js"></script>
+  <script src="controller.js"></script>
+</body>
+</html>

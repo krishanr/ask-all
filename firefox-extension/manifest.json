@@ -1,0 +1,43 @@
+{
+  "manifest_version": 2,
+  "name": "Ask All",
+  "version": "1.1.0",
+  "description": "Ask Claude, ChatGPT, Gemini, Grok, Qwen, OpenRouter and more the same question, side by side.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "ask-all@local",
+      "strict_min_version": "115.0"
+    }
+  },
+  "permissions": [
+    "tabs",
+    "storage",
+    "https://claude.ai/*",
+    "https://chatgpt.com/*",
+    "https://gemini.google.com/*",
+    "https://grok.com/*",
+    "https://chat.qwen.ai/*",
+    "https://openrouter.ai/*",
+    "https://chat.deepseek.com/*",
+    "https://chat.mistral.ai/*",
+    "https://www.perplexity.ai/*",
+    "https://copilot.microsoft.com/*",
+    "https://www.meta.ai/*",
+    "https://www.kimi.com/*"
+  ],
+  "background": {
+    "scripts": [
+      "background.js"
+    ]
+  },
+  "browser_action": {
+    "default_title": "Ask All"
+  },
+  "optional_permissions": [
+    "*://*/*"
+  ],
+  "options_ui": {
+    "page": "settings.html",
+    "open_in_tab": true
+  }
+}

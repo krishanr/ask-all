@@ -1,0 +1,34 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: #1e1e1e; color: #ddd;
+  font: 13px system-ui, sans-serif; }
+body { display: flex; flex-direction: column; }
+
+#bar { display: flex; gap: 8px; padding: 8px; border-bottom: 1px solid #333; }
+#question { flex: 1; resize: vertical; min-height: 44px; max-height: 240px;
+  padding: 8px; border-radius: 6px; border: 1px solid #444; background: #2a2a2a;
+  color: #eee; font: inherit; font-size: 14px; }
+#question:focus { outline: 2px solid #4a7dff; border-color: transparent; }
+#controls { display: flex; flex-direction: column; gap: 6px; min-width: 200px; }
+#controls > div { display: flex; flex-wrap: wrap; gap: 4px 10px; }
+button { padding: 6px 12px; border-radius: 6px; border: 1px solid #444;
+  background: #333; color: #eee; cursor: pointer; font: inherit; }
+button:hover { background: #3d3d3d; }
+#send { background: #3563e9; border-color: #3563e9; font-weight: 600; }
+#send:hover { background: #4a74f0; }
+#send:disabled { opacity: .6; cursor: default; }
+label { cursor: pointer; user-select: none; }
+
+#panes { flex: 1; display: flex; min-height: 0; }
+.pane { flex: 1; display: flex; flex-direction: column; min-width: 0;
+  border-right: 1px solid #333; }
+.pane:last-child { border-right: none; }
+.pane.hidden { display: none; }
+.pane-head { display: flex; align-items: center; gap: 6px; padding: 4px 8px;
+  background: #252525; border-bottom: 1px solid #333; }
+.pane-head .name { font-weight: 600; }
+.pane-head .status { flex: 1; color: #999; overflow: hidden; white-space: nowrap;
+  text-overflow: ellipsis; }
+.pane-head .status.ok { color: #6c6; }
+.pane-head .status.err { color: #f77; }
+.pane-head button { padding: 2px 8px; font-size: 12px; }
+webview { flex: 1; width: 100%; }

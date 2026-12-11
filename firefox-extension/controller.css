@@ -1,0 +1,25 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: #1e1e1e; color: #ddd;
+  font: 13px system-ui, sans-serif; }
+body { display: flex; gap: 8px; padding: 8px; }
+#main { flex: 1; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+#history { padding: 4px 6px; border-radius: 6px; border: 1px solid #444; background: #2a2a2a;
+  color: #ccc; font: inherit; }
+#history:disabled { opacity: .6; }
+#question { flex: 1; resize: none; padding: 8px; border-radius: 6px;
+  border: 1px solid #444; background: #2a2a2a; color: #eee; font: inherit; font-size: 14px; }
+#question:focus { outline: 2px solid #4a7dff; border-color: transparent; }
+#side { width: 260px; display: flex; flex-direction: column; gap: 6px; }
+.row { display: flex; gap: 6px; }
+.row button { flex: 1; }
+button { padding: 6px 12px; border-radius: 6px; border: 1px solid #444;
+  background: #333; color: #eee; cursor: pointer; font: inherit; }
+button:hover { background: #3d3d3d; }
+#send { background: #3563e9; border-color: #3563e9; font-weight: 600; }
+#send:disabled { opacity: .6; cursor: default; }
+#active { font-size: 12px; color: #bbb; }
+label { cursor: pointer; user-select: none; }
+#status { font-size: 12px; line-height: 1.4; color: #aaa; overflow: auto; }
+#status .ok { color: #6c6; }
+#status .err { color: #f77; }
+#close-all:hover { background: #7a2f2f; border-color: #7a2f2f; }
