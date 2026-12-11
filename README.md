@@ -4,6 +4,8 @@ Ask Claude, ChatGPT, Gemini and other AI chat sites the same question at once,
 and read the answers side by side. It uses the real websites with your own
 logged-in accounts, so there are no API keys and no per-question cost.
 
+![Ask All in Firefox: one question sent to Claude and Grok, answering side by side](docs/screenshot.png)
+
 There are two versions:
 
 - **Firefox extension** (recommended): works with every site, including
